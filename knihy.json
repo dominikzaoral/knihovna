@@ -5926,5 +5926,48 @@
   "domacnost": "Doma",
   "umisteni": "Pokojík, horní police, 1. zleva: Příroda a pověsti",
   "pridano": "2026-12-29"
+ },
+ {
+  "id": "babky-v-mexiku",
+  "nazev": "Babky v Mexiku",
+  "autor": "Marka Míková",
+  "zanr": [
+   "Pro děti",
+   "Humor"
+  ],
+  "vek": 6,
+  "stran": 62,
+  "rok": 2026,
+  "vydavatel": "Meander",
+  "jazyk": "Čeština",
+  "barva": 6,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík",
+  "popis": "Tři babky se sbalí a vyrazí letadlem do Mexika.",
+  "ilustrator": "Galina Miklínová",
+  "isbn": "9788075583048",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "ahoj-kytko",
+  "nazev": "Ahoj kytko",
+  "autor": "Andrea Tachezy",
+  "zanr": [
+   "Pro děti"
+  ],
+  "vek": 3,
+  "stran": 52,
+  "rok": 2026,
+  "vydavatel": "Host",
+  "jazyk": "Čeština",
+  "barva": 3,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík",
+  "popis": "Obrázková knížka o Madle, která má kamarádku kytku.",
+  "ilustrator": "Andrea Tachezy",
+  "isbn": "9788027524341",
+  "pridano": "2026-12-29"
  }
 ]
