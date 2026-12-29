@@ -3622,5 +3622,2251 @@
   "umisteni": "Pracovna, vyšší police, 2. zleva: Řemesla a tvoření",
   "popis": "Jak vypěstovat a tvarovat bonsaj ze stromů a keřů, které u nás běžně rostou.",
   "pridano": "2026-12-29"
+ },
+ {
+  "id": "cerny-petricek",
+  "nazev": "Černý Petříček",
+  "autor": "Karolína Světlá",
+  "zanr": [
+   "Klasika",
+   "Povídky"
+  ],
+  "vek": 12,
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "mala",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 1. zleva: Příroda a pověsti",
+  "popis": "Obrázek ze života staré Prahy.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "poznavame-nase-ptaky-1",
+  "nazev": "Poznáváme naše ptáky 1",
+  "autor": "Mirko Fryček, Ludmila Fryčková",
+  "zanr": [
+   "Populárně-naučná"
+  ],
+  "vek": 12,
+  "vydavatel": "SPN",
+  "jazyk": "Čeština",
+  "barva": 9,
+  "velikost": "mala",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 1. zleva: Příroda a pověsti",
+  "popis": "Kapesní průvodce, jak ptáky poznat podle zbarvení, velikosti, zpěvu a prostředí. První díl.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "zaciname-vcelarit",
+  "nazev": "Začínáme včelařit",
+  "autor": "Jozef Šefčík",
+  "zanr": [
+   "Řemesla a hobby"
+  ],
+  "vek": 12,
+  "stran": 95,
+  "rok": 2014,
+  "vydavatel": "Grada",
+  "jazyk": "Čeština",
+  "barva": 3,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 1. zleva: Příroda a pověsti",
+  "popis": "Příručka pro ty, kdo si chtějí pořídit první včelstvo.",
+  "isbn": "9788024748573",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "posledni-rok",
+  "nazev": "Poslední rok",
+  "autor": "Marie Podešvová",
+  "zanr": [
+   "Román"
+  ],
+  "vek": 15,
+  "stran": 201,
+  "rok": 1974,
+  "vydavatel": "Profil",
+  "jazyk": "Čeština",
+  "barva": 10,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 1. zleva: Příroda a pověsti",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "desni-dinosauri",
+  "nazev": "Děsní dinosauři",
+  "autor": "Martin Oliver",
+  "original": "Dead Dinosaurs",
+  "serie": "Fokus",
+  "zanr": [
+   "Pro děti",
+   "Populárně-naučná",
+   "Humor"
+  ],
+  "vek": 8,
+  "stran": 132,
+  "vydavatel": "Egmont ČR",
+  "jazyk": "Čeština",
+  "barva": 3,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 1. zleva: Příroda a pověsti",
+  "popis": "Dinosauři s humorem: co byli zač, jak žili a jak se o nich dozvídáme.",
+  "ilustrator": "Daniel Postgate",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "nejstarsi-povesti-ceske",
+  "nazev": "Nejstarší pověsti české",
+  "autor": "Vladimír Karbusický",
+  "zanr": [
+   "Mytologie",
+   "Historie"
+  ],
+  "vek": 15,
+  "vydavatel": "Mladá fronta",
+  "jazyk": "Čeština",
+  "barva": 2,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 1. zleva: Příroda a pověsti",
+  "popis": "Rozbor nejstarších českých pověstí: odkud se vzaly a co na nich může být pravdy.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "rozum-pod-lavici",
+  "nazev": "Rozum pod lavicí",
+  "autor": "Olga Elmanová",
+  "zanr": [
+   "Pro děti",
+   "Populárně-naučná"
+  ],
+  "vek": 10,
+  "stran": 286,
+  "vydavatel": "Knižní klub",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 1. zleva: Příroda a pověsti",
+  "popis": "Zajímavosti a souvislosti, které v učebnicích nebývají.",
+  "ilustrator": "Jiří Fixl",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "cteni-ze-starych-kronik-a-legend",
+  "nazev": "Čtení ze starých kronik a legend",
+  "autor": "Jiřina Macháčková",
+  "zanr": [
+   "Historie",
+   "Mytologie"
+  ],
+  "vek": 12,
+  "stran": 199,
+  "rok": 1974,
+  "vydavatel": "Albatros",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 1. zleva: Příroda a pověsti",
+  "popis": "Výběr příběhů ze starých českých kronik a legend.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "cerstve-deflorovana-divka-a-jine-pribehy",
+  "nazev": "Čerstvě deflorovaná dívka a jiné příběhy",
+  "autor": "Edward Gorey",
+  "zanr": [
+   "Komiks",
+   "Humor"
+  ],
+  "vek": 15,
+  "stran": 116,
+  "rok": 2013,
+  "vydavatel": "Dokořán",
+  "jazyk": "Čeština",
+  "barva": 9,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 1. zleva: Příroda a pověsti",
+  "popis": "Kreslené příběhy s Goreyho černým humorem a jemnou perokresbou.",
+  "isbn": "9788073634421",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "dva-roky-prazdnin",
+  "nazev": "Dva roky prázdnin",
+  "autor": "Jules Verne",
+  "original": "Deux ans de vacances",
+  "zanr": [
+   "Dobrodružná",
+   "Klasika"
+  ],
+  "vek": 10,
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 2. zleva: Dobrodružství a fantasy",
+  "popis": "Parta školáků ztroskotá na neznámém ostrově a dva roky se musí obejít bez dospělých.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "tajuplny-ostrov",
+  "nazev": "Tajuplný ostrov",
+  "autor": "Jules Verne",
+  "original": "L'Île mystérieuse",
+  "zanr": [
+   "Dobrodružná",
+   "Klasika"
+  ],
+  "vek": 10,
+  "jazyk": "Čeština",
+  "barva": 3,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 2. zleva: Dobrodružství a fantasy",
+  "popis": "Trosečníci z balónu si na pustém ostrově budují nový život a někdo neznámý jim pomáhá.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "liska-bystrouska",
+  "nazev": "Liška Bystrouška",
+  "autor": "Rudolf Těsnohlídek",
+  "zanr": [
+   "Klasika",
+   "Humor"
+  ],
+  "vek": 10,
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 2. zleva: Dobrodružství a fantasy",
+  "popis": "Chytrá liška, kterou si revírník vezme domů, uteče zpátky do lesa a dál dělá lidem naschvály.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "kocovnici-severu",
+  "nazev": "Kočovníci severu",
+  "autor": "James Oliver Curwood",
+  "original": "Nomads of the North",
+  "zanr": [
+   "Dobrodružná"
+  ],
+  "vek": 10,
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 2. zleva: Dobrodružství a fantasy",
+  "popis": "Medvídě a štěně se v kanadské divočině učí přežít bez člověka.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "tvorivy-adventni-kalendar",
+  "nazev": "Tvořivý adventní kalendář",
+  "autor": "Irena Koukalová Uličná",
+  "zanr": [
+   "Řemesla a hobby",
+   "Pro děti"
+  ],
+  "vek": 6,
+  "stran": 246,
+  "rok": 2016,
+  "vydavatel": "CPress",
+  "jazyk": "Čeština",
+  "barva": 1,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 2. zleva: Dobrodružství a fantasy",
+  "popis": "Nápady na tvoření a společné chvíle na každý den adventu.",
+  "isbn": "9788026412977",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "velka-kniha-pro-male-mistry-3",
+  "nazev": "Velká kniha pro malé mistry 3",
+  "autor": "Ursula Barffová, Inge Burkhardtová, Jutta Maierová",
+  "zanr": [
+   "Řemesla a hobby",
+   "Pro děti"
+  ],
+  "vek": 6,
+  "stran": 207,
+  "rok": 1997,
+  "vydavatel": "Ikar",
+  "jazyk": "Čeština",
+  "barva": 9,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 2. zleva: Dobrodružství a fantasy",
+  "popis": "Návody na tvoření s dětmi z papíru, přírodnin a dalších materiálů.",
+  "isbn": "8072021931",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "pet-nedel-v-balone",
+  "nazev": "Pět neděl v balóně",
+  "autor": "Jules Verne",
+  "original": "Cinq semaines en ballon",
+  "zanr": [
+   "Dobrodružná",
+   "Klasika"
+  ],
+  "vek": 10,
+  "vydavatel": "Mladá fronta",
+  "jazyk": "Čeština",
+  "barva": 2,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 2. zleva: Dobrodružství a fantasy",
+  "popis": "Doktor Fergusson se s přáteli vydá přeletět Afriku balónem.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "kouzelnikova-zahrada",
+  "nazev": "Kouzelníkova zahrada",
+  "autor": "Zdeněk Adla",
+  "zanr": [
+   "Pro děti"
+  ],
+  "vek": 10,
+  "stran": 203,
+  "vydavatel": "Albatros",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 2. zleva: Dobrodružství a fantasy",
+  "ilustrator": "Josef Paleček",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "stare-povesti-ceske",
+  "nazev": "Staré pověsti české",
+  "autor": "Alois Jirásek",
+  "zanr": [
+   "Mytologie",
+   "Klasika"
+  ],
+  "vek": 10,
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 2. zleva: Dobrodružství a fantasy",
+  "popis": "Praotec Čech, Libuše, Horymír, blaničtí rytíři a další pověsti.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "pribehy-odysseovy",
+  "nazev": "Příběhy Odysseovy",
+  "autor": "Rudolf Mertlík",
+  "zanr": [
+   "Mytologie",
+   "Dobrodružná"
+  ],
+  "vek": 10,
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 2. zleva: Dobrodružství a fantasy",
+  "popis": "Odysseovo bloudění po moři a návrat na Ithaku převyprávěné pro mladé čtenáře.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "draci-jezdec",
+  "nazev": "Dračí jezdec",
+  "autor": "Cornelia Funkeová",
+  "original": "Drachenreiter",
+  "zanr": [
+   "Fantasy",
+   "Pro děti"
+  ],
+  "vek": 8,
+  "stran": 330,
+  "rok": 2003,
+  "vydavatel": "Knižní klub",
+  "jazyk": "Čeština",
+  "barva": 1,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 2. zleva: Dobrodružství a fantasy",
+  "popis": "Stříbrný drak se s koboldkou a chlapcem Benem vydá hledat místo, kde mohou draci žít v klidu.",
+  "isbn": "8024210681",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "carodejuv-synovec",
+  "nazev": "Čarodějův synovec",
+  "autor": "C. S. Lewis",
+  "original": "The Magician's Nephew",
+  "serie": "Letopisy Narnie",
+  "dil": 1,
+  "zanr": [
+   "Fantasy",
+   "Pro děti"
+  ],
+  "vek": 8,
+  "stran": 208,
+  "vydavatel": "Fragment",
+  "jazyk": "Čeština",
+  "barva": 4,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 2. zleva: Dobrodružství a fantasy",
+  "popis": "Digory a Polly se kouzelnými prsteny dostanou mezi světy a jsou u zrodu Narnie.",
+  "ilustrator": "Pauline Baynes",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "lev-carodejnice-a-skrin",
+  "nazev": "Lev, čarodějnice a skříň",
+  "autor": "C. S. Lewis",
+  "original": "The Lion, the Witch and the Wardrobe",
+  "serie": "Letopisy Narnie",
+  "dil": 2,
+  "zanr": [
+   "Fantasy",
+   "Pro děti"
+  ],
+  "vek": 8,
+  "stran": 200,
+  "vydavatel": "Fragment",
+  "jazyk": "Čeština",
+  "barva": 9,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 2. zleva: Dobrodružství a fantasy",
+  "popis": "Čtyři sourozenci projdou skříní do země, kde vládne věčná zima.",
+  "ilustrator": "Pauline Baynes",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "nijura-dedictvi-koruny-elfu",
+  "nazev": "Nijura: Dědictví koruny elfů",
+  "autor": "Jenny-Mai Nuyen",
+  "original": "Nijura. Das Erbe der Elfenkrone",
+  "zanr": [
+   "Fantasy"
+  ],
+  "vek": 12,
+  "stran": 481,
+  "rok": 2007,
+  "vydavatel": "Knižní klub",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 2. zleva: Dobrodružství a fantasy",
+  "popis": "Fantasy o ukradené koruně elfů a dívce, která patří do dvou světů.",
+  "isbn": "9788024219639",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "zarikavac",
+  "nazev": "Zaříkávač",
+  "autor": "Michael Scott",
+  "original": "The Necromancer",
+  "serie": "Tajemství nesmrtelného Nikolase Flamela",
+  "dil": 4,
+  "zanr": [
+   "Fantasy"
+  ],
+  "vek": 12,
+  "stran": 376,
+  "vydavatel": "Knižní klub",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 2. zleva: Dobrodružství a fantasy",
+  "popis": "Čtvrtý díl: dvojčata se vracejí do San Franciska a nevědí, komu věřit.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "vedma",
+  "nazev": "Vědma",
+  "autor": "Michael Scott",
+  "original": "The Sorceress",
+  "serie": "Tajemství nesmrtelného Nikolase Flamela",
+  "dil": 3,
+  "zanr": [
+   "Fantasy"
+  ],
+  "vek": 12,
+  "stran": 478,
+  "vydavatel": "Knižní klub",
+  "jazyk": "Čeština",
+  "barva": 6,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 2. zleva: Dobrodružství a fantasy",
+  "popis": "Třetí díl: útěk před Temnými Staršími pokračuje v Londýně.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "carodej",
+  "nazev": "Čaroděj",
+  "autor": "Michael Scott",
+  "original": "The Magician",
+  "serie": "Tajemství nesmrtelného Nikolase Flamela",
+  "dil": 2,
+  "zanr": [
+   "Fantasy"
+  ],
+  "vek": 12,
+  "stran": 454,
+  "vydavatel": "Knižní klub",
+  "jazyk": "Čeština",
+  "barva": 2,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 2. zleva: Dobrodružství a fantasy",
+  "popis": "Druhý díl: dvojčata Sophie a Josh se s Flamelem ocitnou v Paříži.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "alchymista",
+  "nazev": "Alchymista",
+  "autor": "Michael Scott",
+  "original": "The Alchemyst",
+  "serie": "Tajemství nesmrtelného Nikolase Flamela",
+  "dil": 1,
+  "zanr": [
+   "Fantasy"
+  ],
+  "vek": 12,
+  "stran": 375,
+  "vydavatel": "Knižní klub",
+  "jazyk": "Čeština",
+  "barva": 1,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 2. zleva: Dobrodružství a fantasy",
+  "popis": "První díl: dvojčata Sophie a Josh se připletou do boje o knihu, kterou chrání nesmrtelný alchymista Nicolas Flamel.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "valecnik",
+  "nazev": "Válečník",
+  "autor": "Michael Scott",
+  "original": "The Warlock",
+  "serie": "Tajemství nesmrtelného Nikolase Flamela",
+  "dil": 5,
+  "zanr": [
+   "Fantasy"
+  ],
+  "vek": 12,
+  "stran": 363,
+  "vydavatel": "Knižní klub",
+  "jazyk": "Čeština",
+  "barva": 10,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, horní police, 2. zleva: Dobrodružství a fantasy",
+  "popis": "Pátý díl: dvojčata stojí proti sobě a blíží se rozhodující střet.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "chodil-svetem-ostrozok",
+  "nazev": "Chodil světem Oštrozok",
+  "autor": "Jindřiška Ptáčková",
+  "zanr": [
+   "Pro děti"
+  ],
+  "vek": 6,
+  "stran": 55,
+  "rok": 1995,
+  "vydavatel": "Orbis",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 1. zleva: Stoh s prvním čtením",
+  "ilustrator": "Adolf Born",
+  "isbn": "8023500422",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "pilny-jako-hmyz",
+  "nazev": "Pilný jako hmyz",
+  "autor": "Jules Howard",
+  "zanr": [
+   "Pro děti",
+   "Populárně-naučná"
+  ],
+  "vek": 6,
+  "stran": 80,
+  "rok": 2024,
+  "vydavatel": "Dobrovský",
+  "jazyk": "Čeština",
+  "barva": 3,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 1. zleva: Stoh s prvním čtením",
+  "popis": "Obrazová knížka o tom, co všechno hmyz dokáže a proč ho potřebujeme.",
+  "ilustrator": "Gosia Herba",
+  "isbn": "9788027742165",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "ctyrlistek-cirkus-pepi",
+  "nazev": "Čtyřlístek: Cirkus Pepi",
+  "autor": "Jaroslav Němeček",
+  "zanr": [
+   "Komiks",
+   "Pro děti",
+   "Humor"
+  ],
+  "vek": 6,
+  "jazyk": "Čeština",
+  "barva": 7,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 1. zleva: Stoh s prvním čtením",
+  "popis": "Fifinka, Bobík, Pinďa a Myšpulín a jejich příhody s cirkusem.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "vesela-skola-prvnacky-vola",
+  "nazev": "Veselá škola prvňáčky volá",
+  "autor": "Zuzana Pospíšilová",
+  "zanr": [
+   "Pro děti"
+  ],
+  "vek": 6,
+  "stran": 74,
+  "rok": 2025,
+  "vydavatel": "Panda",
+  "jazyk": "Čeština",
+  "barva": 7,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 1. zleva: Stoh s prvním čtením",
+  "popis": "Čtení pro děti, které jdou poprvé do školy.",
+  "ilustrator": "Marie Koželuhová",
+  "isbn": "9788090882430",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "edo-pepo-kdopak-je-to",
+  "nazev": "Edo! Pepo! Kdopak je to?",
+  "autor": "Vendula Hegerová",
+  "zanr": [
+   "Pro děti"
+  ],
+  "vek": 3,
+  "stran": 62,
+  "rok": 2026,
+  "vydavatel": "Portál",
+  "jazyk": "Čeština",
+  "barva": 9,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 1. zleva: Stoh s prvním čtením",
+  "isbn": "9788026224006",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "kamarad-jako-zadny-jiny",
+  "nazev": "Kamarád jako žádný jiný",
+  "autor": "Oliver Scherz",
+  "zanr": [
+   "Pro děti"
+  ],
+  "vek": 6,
+  "stran": 127,
+  "rok": 2025,
+  "vydavatel": "Bambook",
+  "jazyk": "Čeština",
+  "barva": 7,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 1. zleva: Stoh s prvním čtením",
+  "ilustrator": "Barbara Scholz",
+  "isbn": "9788027169528",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "kure-napipi-a-jeho-pratele",
+  "nazev": "Kuře Napipi a jeho přátelé",
+  "autor": "Ondřej Sekora",
+  "zanr": [
+   "Pro děti",
+   "Klasika"
+  ],
+  "vek": 3,
+  "stran": 73,
+  "jazyk": "Čeština",
+  "barva": 3,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 1. zleva: Stoh s prvním čtením",
+  "popis": "Zvědavé kuře poznává dvorek i svět za ním a hledá si kamarády.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "dobrou-noc-muj-hrdino",
+  "nazev": "Dobrou noc, můj hrdino!",
+  "autor": "Kateřina Závadová",
+  "zanr": [
+   "Pro děti"
+  ],
+  "vek": 3,
+  "stran": 158,
+  "rok": 2017,
+  "vydavatel": "Mladá fronta",
+  "jazyk": "Čeština",
+  "barva": 1,
+  "velikost": "mala",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 1. zleva: Stoh s prvním čtením",
+  "ilustrator": "Jiří Votruba",
+  "isbn": "9788020440112",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "kocka-v-zemi-cisel",
+  "nazev": "Kočka v Zemi čísel",
+  "autor": "Ivar Ekeland",
+  "original": "The Cat in Numberland",
+  "zanr": [
+   "Pro děti",
+   "Populárně-naučná"
+  ],
+  "vek": 8,
+  "stran": 61,
+  "rok": 2013,
+  "vydavatel": "KANT",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 1. zleva: Stoh s prvním čtením",
+  "popis": "Kočka se zatoulá do hotelu, kde bydlí čísla, a čtenář cestou narazí na nekonečno.",
+  "ilustrator": "John O'Brien",
+  "isbn": "9788074371110",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "vecernicek-nejen-detem",
+  "nazev": "Večerníček nejen dětem",
+  "autor": "",
+  "zanr": [
+   "Film a divadlo",
+   "Populárně-naučná"
+  ],
+  "vek": 10,
+  "stran": 380,
+  "rok": 2025,
+  "vydavatel": "Česká televize",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 1. zleva: Stoh s prvním čtením",
+  "popis": "Velká kniha k šedesátinám Večerníčka: seriály, postavičky a lidé, kteří je vytvořili.",
+  "isbn": "9788074043963",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "krkonosske-pohadky",
+  "nazev": "Krkonošské pohádky",
+  "autor": "Marie Kubátová",
+  "zanr": [
+   "Pohádky",
+   "Pro děti"
+  ],
+  "vek": 6,
+  "stran": 95,
+  "rok": 2011,
+  "vydavatel": "Fragment",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 1. zleva: Stoh s prvním čtením",
+  "popis": "Krakonoš, Trautenberk a lidé z hor.",
+  "ilustrator": "Blanka Řehulková",
+  "isbn": "9788025311264",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "kronika-lesa-pripad-ztracenych-jezku",
+  "nazev": "Kronika lesa: Případ ztracených ježků",
+  "autor": "Martin Máj",
+  "serie": "Kronika lesa",
+  "dil": 1,
+  "zanr": [
+   "Pro děti",
+   "Detektivka"
+  ],
+  "vek": 8,
+  "stran": 185,
+  "rok": 2023,
+  "vydavatel": "Host",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 1. zleva: Stoh s prvním čtením",
+  "ilustrator": "Bianka Török",
+  "isbn": "9788027517879",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "bylo-nas-pet",
+  "nazev": "Bylo nás pět",
+  "autor": "Karel Poláček",
+  "zanr": [
+   "Humor",
+   "Klasika"
+  ],
+  "vek": 10,
+  "jazyk": "Čeština",
+  "barva": 2,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 1. zleva: Stoh s prvním čtením",
+  "popis": "Petr Bajza vypráví, co všechno zažívá se čtyřmi kamarády na maloměstě.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "nase-hory",
+  "nazev": "Naše hory",
+  "autor": "Jiří Čihař, Antonín Pospíšil",
+  "zanr": [
+   "Populárně-naučná",
+   "Cestování"
+  ],
+  "vek": 10,
+  "stran": 316,
+  "rok": 1976,
+  "vydavatel": "Albatros",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "mala",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 2. zleva: Stoh kapesních encyklopedií",
+  "popis": "Kapesní průvodce po našich pohořích.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "ceska-mesta",
+  "nazev": "Česká města",
+  "autor": "Jiří Louda, Josef Herčík",
+  "zanr": [
+   "Populárně-naučná",
+   "Historie"
+  ],
+  "vek": 10,
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "mala",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 2. zleva: Stoh kapesních encyklopedií",
+  "popis": "Kapesní přehled měst s jejich znaky a stručnou historií.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "mala-tabornicka-encyklopedie",
+  "nazev": "Malá tábornická encyklopedie",
+  "autor": "Vladimír Kubeš",
+  "zanr": [
+   "Populárně-naučná",
+   "Řemesla a hobby"
+  ],
+  "vek": 10,
+  "stran": 334,
+  "vydavatel": "Albatros",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "mala",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 2. zleva: Stoh kapesních encyklopedií",
+  "popis": "Co se hodí umět v přírodě a na táboře.",
+  "ilustrator": "Květoslav Hísek",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "hadej-hadej-hadaci",
+  "nazev": "Hádej, hádej, hadači",
+  "autor": "Josef Strouhal",
+  "zanr": [
+   "Pro děti",
+   "Hry"
+  ],
+  "vek": 6,
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "mala",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 2. zleva: Stoh kapesních encyklopedií",
+  "popis": "Kapesní sbírka hádanek.",
+  "ilustrator": "Jiří Kalousek",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "broucci",
+  "nazev": "Broučci",
+  "autor": "Jan Karafiát",
+  "zanr": [
+   "Pohádky",
+   "Klasika",
+   "Pro děti"
+  ],
+  "vek": 3,
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 3. zleva: Pro nejmenší",
+  "popis": "Malý Brouček se učí létat a svítit lidem na cestu. Výtisk se šedým hřbetem.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "stesti",
+  "nazev": "Štěstí",
+  "autor": "Antoine de Saint-Exupéry",
+  "zanr": [
+   "Eseje"
+  ],
+  "vek": 15,
+  "stran": 48,
+  "rok": 2016,
+  "vydavatel": "Pragma",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "mala",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 3. zleva: Pro nejmenší",
+  "popis": "Malý výběr myšlenek o štěstí.",
+  "isbn": "9788073494957",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "neco-ti-povim-johane",
+  "nazev": "Něco ti povím, Johane",
+  "autor": "Klára Pondělíčková",
+  "zanr": [
+   "Pro děti"
+  ],
+  "vek": 6,
+  "stran": 50,
+  "rok": 2014,
+  "jazyk": "Čeština",
+  "barva": 2,
+  "velikost": "mala",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 3. zleva: Pro nejmenší",
+  "ilustrator": "Andrea Tachezy",
+  "isbn": "9788086471495",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "knizka-proti-nude",
+  "nazev": "Knížka proti nudě",
+  "autor": "Cynthia L. Copeland",
+  "zanr": [
+   "Pro děti",
+   "Hry"
+  ],
+  "vek": 6,
+  "stran": 270,
+  "rok": 2014,
+  "vydavatel": "Portál",
+  "jazyk": "Čeština",
+  "barva": 9,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 3. zleva: Pro nejmenší",
+  "popis": "Zásoba her a nápadů pro chvíle, kdy není co dělat.",
+  "isbn": "9788026206279",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "nejkrasnejsi-pisnicky-pro-deti",
+  "nazev": "Nejkrásnější písničky pro děti",
+  "autor": "",
+  "zanr": [
+   "Pro děti",
+   "Hudba"
+  ],
+  "vek": 2,
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "mala",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 3. zleva: Pro nejmenší",
+  "popis": "Leporelo s písničkami.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "ramus-v-dzungli",
+  "nazev": "Rámus v džungli",
+  "autor": "Clare Fennell",
+  "zanr": [
+   "Pro děti"
+  ],
+  "vek": 2,
+  "stran": 8,
+  "rok": 2018,
+  "vydavatel": "Svojtka & Co.",
+  "jazyk": "Čeština",
+  "barva": 3,
+  "velikost": "mala",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 3. zleva: Pro nejmenší",
+  "popis": "Zvukové leporelo se zvířaty z džungle.",
+  "isbn": "9788025621967",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "moje-prvni-klasika",
+  "nazev": "Moje první klasika",
+  "autor": "Marion Billet",
+  "zanr": [
+   "Pro děti",
+   "Hudba"
+  ],
+  "vek": 2,
+  "vydavatel": "Axióma",
+  "jazyk": "Čeština",
+  "barva": 1,
+  "velikost": "mala",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 3. zleva: Pro nejmenší",
+  "popis": "Zvuková knížka s ukázkami klasické hudby.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "kalamajka-mik-mik-mik",
+  "nazev": "Kalamajka mik mik mik",
+  "autor": "",
+  "zanr": [
+   "Pro děti"
+  ],
+  "vek": 2,
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "mala",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 3. zleva: Pro nejmenší",
+  "popis": "Lidová říkadla pro nejmenší.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "tlapkova-patrola-dobrou-noc-s-tlapkami",
+  "nazev": "Tlapková patrola: Dobrou noc s tlapkami",
+  "autor": "",
+  "zanr": [
+   "Pro děti"
+  ],
+  "vek": 2,
+  "rok": 2022,
+  "vydavatel": "Egmont",
+  "jazyk": "Čeština",
+  "barva": 1,
+  "velikost": "mala",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 3. zleva: Pro nejmenší",
+  "popis": "Leporelo na dobrou noc.",
+  "isbn": "9788025251676",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "vsechny-hudby-sveta",
+  "nazev": "Všechny hudby světa",
+  "autor": "Marion Billet",
+  "zanr": [
+   "Pro děti",
+   "Hudba"
+  ],
+  "vek": 2,
+  "stran": 16,
+  "rok": 2019,
+  "vydavatel": "Axióma",
+  "jazyk": "Čeština",
+  "barva": 3,
+  "velikost": "mala",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 3. zleva: Pro nejmenší",
+  "popis": "Zvuková knížka s hudbou z různých koutů světa.",
+  "isbn": "9788072923823",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "muj-maly-cajkovskij",
+  "nazev": "Můj malý Čajkovskij",
+  "autor": "Séverine Cordier",
+  "zanr": [
+   "Pro děti",
+   "Hudba"
+  ],
+  "vek": 2,
+  "vydavatel": "Svojtka & Co.",
+  "jazyk": "Čeština",
+  "barva": 7,
+  "velikost": "mala",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 3. zleva: Pro nejmenší",
+  "popis": "Zvukové leporelo s ukázkami Čajkovského hudby.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "muj-maly-mozart",
+  "nazev": "Můj malý Mozart",
+  "autor": "Séverine Cordier",
+  "zanr": [
+   "Pro děti",
+   "Hudba"
+  ],
+  "vek": 2,
+  "stran": 14,
+  "rok": 2019,
+  "vydavatel": "Svojtka & Co.",
+  "jazyk": "Čeština",
+  "barva": 7,
+  "velikost": "mala",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 3. zleva: Pro nejmenší",
+  "popis": "Zvukové leporelo s ukázkami Mozartovy hudby.",
+  "isbn": "9788025626962",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "doktorka-micka-nesikovne-stene",
+  "nazev": "Doktorka Micka: Nešikovné štěně",
+  "autor": "Jane Clarkeová",
+  "serie": "Doktorka Micka",
+  "dil": 1,
+  "zanr": [
+   "Pro děti"
+  ],
+  "vek": 6,
+  "stran": 89,
+  "rok": 2019,
+  "vydavatel": "Fragment",
+  "jazyk": "Čeština",
+  "barva": 4,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 3. zleva: Pro nejmenší",
+  "popis": "Kočičí doktorka ošetřuje zvířátka. První díl.",
+  "isbn": "9788025340905",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "minipedie-objevujeme-svet-telo",
+  "nazev": "Minipedie Objevujeme svět! Tělo",
+  "autor": "Nathalie Choux",
+  "zanr": [
+   "Pro děti",
+   "Populárně-naučná"
+  ],
+  "vek": 2,
+  "stran": 10,
+  "vydavatel": "Svojtka & Co.",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "mala",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 3. zleva: Pro nejmenší",
+  "popis": "Leporelo s pohyblivými prvky o lidském těle.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "minipedie-objevujeme-svet-farma",
+  "nazev": "Minipedie Objevujeme svět! Farma",
+  "autor": "Nathalie Choux",
+  "zanr": [
+   "Pro děti",
+   "Populárně-naučná"
+  ],
+  "vek": 2,
+  "vydavatel": "Svojtka & Co.",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "mala",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 3. zleva: Pro nejmenší",
+  "popis": "Leporelo s pohyblivými prvky o životě na farmě.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "maly-humorista",
+  "nazev": "Malý humorista",
+  "autor": "Jan Nejedlý",
+  "zanr": [
+   "Pro děti",
+   "Humor"
+  ],
+  "vek": 8,
+  "stran": 177,
+  "rok": 2016,
+  "vydavatel": "Meander",
+  "jazyk": "Čeština",
+  "barva": 3,
+  "velikost": "mala",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 3. zleva: Pro nejmenší",
+  "popis": "Vtipy, slovní hříčky a návody, jak být vtipný.",
+  "ilustrator": "Jaromír Plachý",
+  "isbn": "9788087596906",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "andulka-andula",
+  "nazev": "Andulka Andula",
+  "autor": "Patrik Hartl",
+  "zanr": [
+   "Pro děti"
+  ],
+  "vek": 6,
+  "stran": 100,
+  "rok": 2024,
+  "vydavatel": "Bourdon",
+  "jazyk": "Čeština",
+  "barva": 9,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 3. zleva: Pro nejmenší",
+  "ilustrator": "Anna Bergmannová",
+  "isbn": "9788076112001",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "vladana-a-prasopes",
+  "nazev": "Vladana a Prasopes",
+  "autor": "Barbora Haplová",
+  "zanr": [
+   "Pro děti",
+   "Humor"
+  ],
+  "vek": 6,
+  "stran": 84,
+  "rok": 2020,
+  "vydavatel": "Pikola",
+  "jazyk": "Čeština",
+  "barva": 6,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 3. zleva: Pro nejmenší",
+  "popis": "Holčička Vladana a její nezvyklý kamarád Prasopes.",
+  "ilustrator": "Alžběta Göbelová",
+  "isbn": "9788024267890",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "vozidla",
+  "nazev": "Vozidla",
+  "autor": "",
+  "zanr": [
+   "Pro děti"
+  ],
+  "vek": 2,
+  "jazyk": "Čeština",
+  "barva": 9,
+  "velikost": "mala",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 3. zleva: Pro nejmenší",
+  "popis": "Zvukové leporelo o autech a dalších strojích.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "lotta-z-rostacke-ulicky",
+  "nazev": "Lotta z Rošťácké uličky",
+  "autor": "Astrid Lindgrenová",
+  "zanr": [
+   "Pro děti",
+   "Klasika"
+  ],
+  "vek": 6,
+  "stran": 139,
+  "vydavatel": "Albatros",
+  "jazyk": "Čeština",
+  "barva": 3,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 3. zleva: Pro nejmenší",
+  "popis": "Nejmladší ze tří sourozenců má svoji hlavu a málokdy poslechne napoprvé.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "honzikova-cesta",
+  "nazev": "Honzíkova cesta",
+  "autor": "Bohumil Říha",
+  "zanr": [
+   "Pro děti",
+   "Klasika"
+  ],
+  "vek": 3,
+  "jazyk": "Čeština",
+  "barva": 9,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 3. zleva: Pro nejmenší",
+  "popis": "Honzík jede poprvé sám vlakem k babičce a dědečkovi na vesnici.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "povidej-pohadku",
+  "nazev": "Povídej pohádku",
+  "autor": "Adolf Dudek",
+  "zanr": [
+   "Pohádky",
+   "Pro děti"
+  ],
+  "vek": 3,
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 3. zleva: Pro nejmenší",
+  "popis": "Pohádky doplněné obrázky, které pomáhají s vyprávěním.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "dobrou-s-kobrou",
+  "nazev": "Dobrou s kobrou",
+  "autor": "Terry Jones",
+  "zanr": [
+   "Pohádky",
+   "Pro děti",
+   "Humor"
+  ],
+  "vek": 6,
+  "stran": 125,
+  "rok": 2018,
+  "vydavatel": "Pikola",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 3. zleva: Pro nejmenší",
+  "popis": "Třicet legrácek před usnutím od člena Monty Pythonu.",
+  "ilustrator": "Michael Foreman",
+  "isbn": "9788075498830",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "rumcajs",
+  "nazev": "Rumcajs",
+  "autor": "Václav Čtvrtek",
+  "zanr": [
+   "Pohádky",
+   "Klasika",
+   "Pro děti"
+  ],
+  "vek": 6,
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 4. zleva: Mezi booknooky",
+  "popis": "Švec z Jičína se stane loupežníkem v Řáholci, kde žije s Mankou a Cipískem.",
+  "ilustrator": "Radek Pilař",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "princ-mamanek",
+  "nazev": "Princ Mamánek",
+  "autor": "Jan Budař",
+  "zanr": [
+   "Pohádky",
+   "Pro děti"
+  ],
+  "vek": 6,
+  "vydavatel": "XYZ",
+  "jazyk": "Čeština",
+  "barva": 10,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 4. zleva: Mezi booknooky",
+  "popis": "Rozmazlený princ musí ven ze zámku a cestou dospěje.",
+  "ilustrator": "Jan Budař",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "deti-z-bullerbynu",
+  "nazev": "Děti z Bullerbynu",
+  "autor": "Astrid Lindgrenová",
+  "original": "Alla vi barn i Bullerbyn",
+  "zanr": [
+   "Pro děti",
+   "Klasika"
+  ],
+  "vek": 6,
+  "stran": 215,
+  "vydavatel": "Albatros",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 4. zleva: Mezi booknooky",
+  "popis": "Šest dětí ze tří sousedních statků a jejich hry, svátky a rošťárny.",
+  "ilustrator": "Helena Zmatlíková",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "zahrada",
+  "nazev": "Zahrada",
+  "autor": "Jiří Trnka",
+  "zanr": [
+   "Pro děti",
+   "Klasika"
+  ],
+  "vek": 6,
+  "stran": 110,
+  "vydavatel": "Studio Trnka",
+  "jazyk": "Čeština",
+  "barva": 2,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 4. zleva: Mezi booknooky",
+  "popis": "Pět kluků najde za rezavou brankou tajemnou zahradu se zlomyslným kocourem.",
+  "ilustrator": "Jiří Trnka",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "frantisek-z-kompostu",
+  "nazev": "František z kompostu",
+  "autor": "Simona Čechová",
+  "zanr": [
+   "Pro děti",
+   "Populárně-naučná"
+  ],
+  "vek": 3,
+  "stran": 39,
+  "rok": 2021,
+  "vydavatel": "Labyrint",
+  "jazyk": "Čeština",
+  "barva": 10,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 4. zleva: Mezi booknooky",
+  "popis": "Obrázkový příběh žížaly Františka a toho, co se děje v kompostu.",
+  "isbn": "9788086803692",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "rez-kockou",
+  "nazev": "Řez kočkou",
+  "autor": "Tereza Vostradovská, Šárka Svobodná, Robin Král",
+  "zanr": [
+   "Pro děti"
+  ],
+  "vek": 3,
+  "vydavatel": "Běžíliška",
+  "jazyk": "Čeština",
+  "barva": 2,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 4. zleva: Mezi booknooky",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "pohadky-a-povesti-z-moravske-brany",
+  "nazev": "Pohádky a pověsti z Moravské brány",
+  "autor": "Helena Lisická",
+  "zanr": [
+   "Pohádky",
+   "Mytologie"
+  ],
+  "vek": 8,
+  "stran": 213,
+  "rok": 1968,
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 4. zleva: Mezi booknooky",
+  "popis": "Vyprávění z kraje mezi Jeseníky a Beskydami.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "co-kdo-vedel",
+  "nazev": "Co kdo věděl",
+  "autor": "Jan Hostáň",
+  "zanr": [
+   "Pro děti"
+  ],
+  "vek": 6,
+  "stran": 94,
+  "rok": 1962,
+  "vydavatel": "SNDK",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 4. zleva: Mezi booknooky",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "vesmirnicek-aneb-usiname-s-vedou",
+  "nazev": "Vesmírníček aneb usínáme s vědou",
+  "autor": "Petr Brož",
+  "zanr": [
+   "Pro děti",
+   "Populárně-naučná"
+  ],
+  "vek": 6,
+  "stran": 155,
+  "rok": 2022,
+  "vydavatel": "Drobek",
+  "jazyk": "Čeština",
+  "barva": 1,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 5. zleva: Pohádky a obrázkové knížky",
+  "popis": "Krátká povídání o vesmíru na dobrou noc.",
+  "ilustrator": "Lucie Škodová",
+  "isbn": "9788027703821",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "carovna-zima",
+  "nazev": "Čarovná zima",
+  "autor": "Tove Janssonová",
+  "original": "Trollvinter",
+  "serie": "Muminci",
+  "zanr": [
+   "Pro děti",
+   "Fantasy",
+   "Klasika"
+  ],
+  "vek": 8,
+  "vydavatel": "Albatros",
+  "jazyk": "Čeština",
+  "barva": 6,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 5. zleva: Pohádky a obrázkové knížky",
+  "popis": "Muminek se uprostřed zimního spánku probudí a poprvé uvidí sníh.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "doktor-proktor-a-prdici-prasek",
+  "nazev": "Doktor Proktor a prdicí prášek",
+  "autor": "Jo Nesbø",
+  "original": "Doktor Proktors prompepulver",
+  "serie": "Doktor Proktor",
+  "dil": 1,
+  "zanr": [
+   "Pro děti",
+   "Humor"
+  ],
+  "vek": 8,
+  "stran": 196,
+  "rok": 2012,
+  "vydavatel": "Jota",
+  "jazyk": "Čeština",
+  "barva": 9,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 5. zleva: Pohádky a obrázkové knížky",
+  "popis": "Popletený vynálezce a dvě děti přijdou na prášek, který má výbušné účinky.",
+  "isbn": "9788074629099",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "knizka-ferdy-mravence",
+  "nazev": "Knížka Ferdy Mravence",
+  "autor": "Ondřej Sekora",
+  "zanr": [
+   "Pro děti",
+   "Klasika"
+  ],
+  "vek": 6,
+  "stran": 221,
+  "vydavatel": "Pikola",
+  "jazyk": "Čeština",
+  "barva": 3,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 5. zleva: Pohádky a obrázkové knížky",
+  "popis": "Ferda, práce všeho druhu, v souborném vydání.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "knizka-brouka-pytlika",
+  "nazev": "Knížka Brouka Pytlíka",
+  "autor": "Ondřej Sekora",
+  "zanr": [
+   "Pro děti",
+   "Klasika",
+   "Humor"
+  ],
+  "vek": 6,
+  "stran": 145,
+  "rok": 2019,
+  "vydavatel": "Pikola",
+  "jazyk": "Čeština",
+  "barva": 2,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 5. zleva: Pohádky a obrázkové knížky",
+  "popis": "Příhody největšího chvastouna hmyzí říše v souborném vydání.",
+  "isbn": "9788076177666",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "ladovy-vesele-ucebnice",
+  "nazev": "Ladovy veselé učebnice",
+  "autor": "Ladislav Stehlík",
+  "zanr": [
+   "Pro děti",
+   "Humor",
+   "Populárně-naučná"
+  ],
+  "vek": 6,
+  "vydavatel": "Albatros",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 5. zleva: Pohádky a obrázkové knížky",
+  "popis": "Zvířata v básničkách a na obrázcích Josefa Lady.",
+  "ilustrator": "Josef Lada",
+  "poznamka": "Dva díly.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "byla-jednou-kotata",
+  "nazev": "Byla jednou koťata",
+  "autor": "Ljuba Štíplová",
+  "zanr": [
+   "Pro děti",
+   "Pohádky"
+  ],
+  "vek": 3,
+  "vydavatel": "Albatros",
+  "jazyk": "Čeština",
+  "barva": 9,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 5. zleva: Pohádky a obrázkové knížky",
+  "popis": "Příběhy zvědavých koťat.",
+  "ilustrator": "Josef Váňa",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "neplac-muchomurko",
+  "nazev": "Neplač, muchomůrko",
+  "autor": "Daisy Mrázková",
+  "zanr": [
+   "Pro děti",
+   "Klasika"
+  ],
+  "vek": 3,
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 5. zleva: Pohádky a obrázkové knížky",
+  "popis": "Holčička si v lese povídá se zvířaty, stromy i muchomůrkou.",
+  "ilustrator": "Daisy Mrázková",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "hrdinove-zvireci-rise",
+  "nazev": "Hrdinové zvířecí říše",
+  "autor": "Leonardo Mazzeo",
+  "zanr": [
+   "Pro děti",
+   "Populárně-naučná"
+  ],
+  "vek": 6,
+  "stran": 79,
+  "rok": 2025,
+  "vydavatel": "Drobek",
+  "jazyk": "Čeština",
+  "barva": 1,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 5. zleva: Pohádky a obrázkové knížky",
+  "popis": "Zvířata, která se proslavila svými činy nebo schopnostmi.",
+  "ilustrator": "Bianca Austria",
+  "isbn": "9788027760800",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "moje-maminka-je-nejsilnejsi-na-svete",
+  "nazev": "Moje maminka je nejsilnější na světě",
+  "autor": "Nicola Kentová",
+  "original": "The Strongest Mum",
+  "zanr": [
+   "Pro děti"
+  ],
+  "vek": 3,
+  "stran": 25,
+  "rok": 2019,
+  "vydavatel": "Host",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 5. zleva: Pohádky a obrázkové knížky",
+  "popis": "Maminka toho unese strašně moc. Jednou je toho ale příliš.",
+  "isbn": "9788075777461",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "za-pohadkou-kolem-sveta",
+  "nazev": "Za pohádkou kolem světa",
+  "autor": "",
+  "zanr": [
+   "Pohádky",
+   "Pro děti"
+  ],
+  "vek": 6,
+  "jazyk": "Čeština",
+  "barva": 7,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 5. zleva: Pohádky a obrázkové knížky",
+  "popis": "Pohádky z různých zemí.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "zlaty-strevicek",
+  "nazev": "Zlatý střevíček",
+  "autor": "",
+  "zanr": [
+   "Pohádky"
+  ],
+  "vek": 6,
+  "stran": 246,
+  "rok": 1969,
+  "vydavatel": "Lidové nakladatelství",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 5. zleva: Pohádky a obrázkové knížky",
+  "popis": "Ukrajinské lidové pohádky.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "pohadky",
+  "nazev": "Pohádky",
+  "autor": "Karel Jaromír Erben",
+  "zanr": [
+   "Pohádky",
+   "Klasika"
+  ],
+  "vek": 6,
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 5. zleva: Pohádky a obrázkové knížky",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "vesele-pohadky-a-rikadla",
+  "nazev": "Veselé pohádky a říkadla",
+  "autor": "Michail Bulatov",
+  "zanr": [
+   "Pohádky",
+   "Pro děti"
+  ],
+  "vek": 3,
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 5. zleva: Pohádky a obrázkové knížky",
+  "popis": "Ruské pohádky a říkadla pro malé děti.",
+  "ilustrator": "Jaroslav Vodrážka",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "dasenka",
+  "nazev": "Dášeňka",
+  "autor": "Karel Čapek",
+  "zanr": [
+   "Pro děti",
+   "Klasika",
+   "Humor"
+  ],
+  "vek": 6,
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 5. zleva: Pohádky a obrázkové knížky",
+  "popis": "Život štěněte od prvního kňučení, s pohádkami, kterými ho Čapek přemlouval, aby se nechalo fotit.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "narodni-pohadky",
+  "nazev": "Národní pohádky",
+  "autor": "Karel Jaromír Erben, Božena Němcová",
+  "zanr": [
+   "Pohádky",
+   "Klasika"
+  ],
+  "vek": 6,
+  "stran": 64,
+  "rok": 2017,
+  "vydavatel": "Akvarel",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 5. zleva: Pohádky a obrázkové knížky",
+  "popis": "Známé české pohádky převyprávěné pro dnešní děti.",
+  "isbn": "9788090638730",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "o-kralickovi-ktery-chtel-usnout",
+  "nazev": "O králíčkovi, který chtěl usnout",
+  "autor": "Carl-Johan Forssén Ehrlin",
+  "original": "Kaninen som så gärna ville somna",
+  "zanr": [
+   "Pro děti",
+   "Pohádky"
+  ],
+  "vek": 3,
+  "stran": 22,
+  "rok": 2015,
+  "vydavatel": "Kniha Zlín",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 5. zleva: Pohádky a obrázkové knížky",
+  "popis": "Uspávací příběh, který má dětem pomoct zabrat.",
+  "isbn": "9788074733956",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "stvoreni-sveta-stvoreni-cloveka",
+  "nazev": "Stvoření světa / Stvoření člověka",
+  "autor": "Jean Effel",
+  "original": "La Création du monde / La Création de l’homme",
+  "zanr": [
+   "Humor",
+   "Komiks"
+  ],
+  "vek": 12,
+  "rok": 1959,
+  "vydavatel": "SNKLHU",
+  "jazyk": "Čeština",
+  "barva": 3,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 5. zleva: Pohádky a obrázkové knížky",
+  "popis": "Kreslené vtipy o tom, jak Pánbůh tvořil svět a pak Adama s Evou. Kniha se čte z obou stran.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "poznavejme-motyly",
+  "nazev": "Poznávejme motýly",
+  "autor": "Jaroslav Tykač",
+  "zanr": [
+   "Populárně-naučná"
+  ],
+  "vek": 10,
+  "vydavatel": "SPN",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík, dolní police, 5. zleva: Pohádky a obrázkové knížky",
+  "popis": "Obrazový přehled našich motýlů.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "pohadky-k-neuvereni",
+  "nazev": "Pohádky k neuvěření",
+  "autor": "Terry Jones",
+  "original": "Fantastic Stories",
+  "zanr": [
+   "Pohádky",
+   "Pro děti",
+   "Humor"
+  ],
+  "vek": 6,
+  "stran": 150,
+  "rok": 2014,
+  "vydavatel": "Knižní klub",
+  "jazyk": "Čeština",
+  "barva": 3,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík",
+  "popis": "Krátké nečekané pohádky od člena Monty Pythonu.",
+  "ilustrator": "Michael Foreman",
+  "isbn": "9788024244266",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "lisakova-vanocni-nadilka",
+  "nazev": "Lišákova vánoční nadílka",
+  "autor": "Julia Boehmeová",
+  "zanr": [
+   "Pro děti"
+  ],
+  "vek": 3,
+  "stran": 28,
+  "rok": 2023,
+  "vydavatel": "Fragment",
+  "jazyk": "Čeština",
+  "barva": 7,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík",
+  "popis": "Vánoční obrázková knížka o lišákovi a dárcích.",
+  "ilustrator": "Ag Jatkowska",
+  "isbn": "9788025365106",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "uzasne-zeny-ktere-zmenily-svet",
+  "nazev": "Úžasné ženy, které změnily svět",
+  "autor": "Kate Pankhurstová",
+  "original": "Fantastically Great Women Who Changed the World",
+  "zanr": [
+   "Pro děti",
+   "Životopis",
+   "Historie"
+  ],
+  "vek": 6,
+  "rok": 2019,
+  "vydavatel": "Pikola",
+  "jazyk": "Čeština",
+  "barva": 9,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík",
+  "popis": "Obrázkové příběhy žen, které prorazily ve vědě, umění i cestování.",
+  "isbn": "9788076179271",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "pohadky-andersen",
+  "nazev": "Pohádky",
+  "autor": "Hans Christian Andersen",
+  "zanr": [
+   "Pohádky",
+   "Klasika"
+  ],
+  "vek": 6,
+  "stran": 248,
+  "rok": 1957,
+  "vydavatel": "SNDK",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík",
+  "popis": "Výbor Andersenových pohádek s ilustracemi Jiřího Trnky.",
+  "ilustrator": "Jiří Trnka",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "broucci-karafiat",
+  "nazev": "Broučci",
+  "autor": "Jan Karafiát",
+  "zanr": [
+   "Pohádky",
+   "Klasika",
+   "Pro děti"
+  ],
+  "vek": 3,
+  "vydavatel": "Edvard Fastr, Louny",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík",
+  "popis": "Malý Brouček se učí létat a svítit lidem na cestu. Staré vydání s červeným hřbetem.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "za-lesy-a-za-horami",
+  "nazev": "Za lesy a za horami",
+  "autor": "Janina Poraziňská",
+  "zanr": [
+   "Pohádky"
+  ],
+  "vek": 6,
+  "stran": 152,
+  "rok": 1956,
+  "vydavatel": "SNDK",
+  "jazyk": "Čeština",
+  "barva": 4,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík",
+  "popis": "Polské národní pohádky.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "druhy-strom-pohadek-z-celeho-sveta",
+  "nazev": "Druhý strom pohádek z celého světa",
+  "autor": "Jan Vladislav, Vladislav Stanovský",
+  "zanr": [
+   "Pohádky",
+   "Klasika"
+  ],
+  "vek": 6,
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík",
+  "popis": "Velký výbor pohádek od různých národů, druhý svazek.",
+  "ilustrator": "Stanislav Kolíbal",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "praminek-z-carovne-studanky",
+  "nazev": "Pramínek z čarovné studánky",
+  "autor": "Rudolf František Vojíř",
+  "zanr": [
+   "Pohádky"
+  ],
+  "vek": 6,
+  "jazyk": "Čeština",
+  "barva": 4,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "na-veveri-devet-vezi",
+  "nazev": "Na Veveří devět věží",
+  "autor": "Eva Kilianová, Oldřich Sirovátka",
+  "zanr": [
+   "Pohádky",
+   "Mytologie"
+  ],
+  "vek": 6,
+  "stran": 112,
+  "rok": 1962,
+  "vydavatel": "Krajské nakladatelství v Brně",
+  "jazyk": "Čeština",
+  "barva": 9,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík",
+  "ilustrator": "Alois Mikulka",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "pohadky-hradniho-zbrojnose",
+  "nazev": "Pohádky hradního zbrojnoše",
+  "autor": "Ignác Hofírek",
+  "zanr": [
+   "Pohádky"
+  ],
+  "vek": 8,
+  "stran": 130,
+  "rok": 1899,
+  "vydavatel": "I. L. Kober",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík",
+  "popis": "Starý zbrojnoš vypráví dětem pohádky.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "staroprazske-povesti-a-legendy",
+  "nazev": "Staropražské pověsti a legendy",
+  "autor": "Julius Košnář",
+  "zanr": [
+   "Mytologie",
+   "Historie"
+  ],
+  "vek": 10,
+  "vydavatel": "Vincentinum",
+  "jazyk": "Čeština",
+  "barva": 2,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík",
+  "popis": "Pověsti a legendy spojené s pražskými domy, kostely a uličkami.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "pohadky-a-povidky-pro-male-ctenare",
+  "nazev": "Pohádky a povídky pro malé čtenáře",
+  "autor": "Jarmila Hřebejková",
+  "zanr": [
+   "Pohádky",
+   "Pro děti"
+  ],
+  "vek": 6,
+  "vydavatel": "SPN",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík",
+  "popis": "Krátká čtení pro začínající čtenáře.",
+  "ilustrator": "Ota Janeček",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "devatero-pohadek-a-jeste-jedna-jako-privazek-od-josefa-capka",
+  "nazev": "Devatero pohádek a ještě jedna jako přívažek od Josefa Čapka",
+  "autor": "Karel Čapek, Josef Čapek",
+  "zanr": [
+   "Pohádky",
+   "Klasika",
+   "Humor"
+  ],
+  "vek": 6,
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík",
+  "popis": "Pohádky o pošťácích, policajtech, tulácích a doktorech.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "detem-o-detech",
+  "nazev": "Dětem o dětech",
+  "autor": "František Kubka",
+  "zanr": [
+   "Pro děti",
+   "Povídky"
+  ],
+  "vek": 6,
+  "stran": 84,
+  "rok": 1961,
+  "vydavatel": "SNDK",
+  "jazyk": "Čeština",
+  "barva": 2,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík",
+  "ilustrator": "Alena Ladová",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "moravske-narodni-pohadky",
+  "nazev": "Moravské národní pohádky",
+  "autor": "Beneš Method Kulda",
+  "zanr": [
+   "Pohádky",
+   "Klasika"
+  ],
+  "vek": 8,
+  "jazyk": "Čeština",
+  "barva": 1,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík",
+  "popis": "Lidové pohádky, které Kulda sbíral na Moravě.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "spielt-ihr-mit",
+  "nazev": "Spielt ihr mit?",
+  "autor": "",
+  "zanr": [
+   "Pro děti",
+   "Hry"
+  ],
+  "vek": 6,
+  "jazyk": "Němčina",
+  "barva": 3,
+  "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík",
+  "popis": "Německá obrázková knížka o hraní divadla.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "sul-nad-zlato-a-jine-pohadky",
+  "nazev": "Sůl nad zlato a jiné pohádky",
+  "autor": "Božena Němcová",
+  "zanr": [
+   "Pohádky",
+   "Klasika"
+  ],
+  "vek": 6,
+  "stran": 101,
+  "rok": 1965,
+  "vydavatel": "SPN",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík",
+  "popis": "Výbor pohádek Boženy Němcové.",
+  "ilustrator": "Zdeněk Mézl",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "pohadky-bozeny-nemcove",
+  "nazev": "Pohádky Boženy Němcové",
+  "autor": "Božena Němcová",
+  "zanr": [
+   "Pohádky",
+   "Klasika"
+  ],
+  "vek": 6,
+  "jazyk": "Čeština",
+  "barva": 7,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík",
+  "popis": "Starší vydání s malovanou obálkou.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "skrivanek",
+  "nazev": "Skřivánek",
+  "autor": "Jindřich Šimon Baar",
+  "zanr": [
+   "Román",
+   "Klasika"
+  ],
+  "vek": 15,
+  "rok": 1925,
+  "vydavatel": "Českomoravské podniky tiskařské a vydavatelské",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík",
+  "popis": "Román z chodského prostředí.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "kresby",
+  "nazev": "Kresby",
+  "autor": "Bohdan Kaminský",
+  "zanr": [
+   "Povídky",
+   "Klasika"
+  ],
+  "vek": 15,
+  "stran": 185,
+  "vydavatel": "I. L. Kober",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "mala",
+  "domacnost": "Doma",
+  "umisteni": "Pokojík",
+  "popis": "Krátké prózy: Pod křídlem nadšení, Bosňák, Z „knihy přání“ měšťanské besedy v X., Buď dobročinným, Jak jsem byl nihilistou, Autor s interessantní tváří.",
+  "pridano": "2026-12-29"
  }
 ]
