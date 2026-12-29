@@ -1,0 +1,367 @@
+[
+ {
+  "id": "osadnici-z-katanu",
+  "nazev": "Osadníci z Katanu",
+  "original": "Catan",
+  "hraciOd": 3,
+  "hraciDo": 4,
+  "nejlepsi": [
+   4
+  ],
+  "casOd": 60,
+  "casDo": 120,
+  "vek": 10,
+  "narocnost": 2,
+  "hodnoceni": 8,
+  "velikost": "velka",
+  "kategorie": [
+   "Strategická",
+   "Rodinná"
+  ],
+  "autor": "Klaus Teuber",
+  "rok": 1995,
+  "domacnost": "Doma",
+  "popis": "Stavíte vesnice a města na ostrově, sbíráte suroviny podle hodů kostkou a s ostatními o ně smlouváte.",
+  "rozsireni": [
+   "Námořníci"
+  ],
+  "barva": 2,
+  "pridano": "2026-12-01"
+ },
+ {
+  "id": "carcassonne",
+  "nazev": "Carcassonne",
+  "original": "Carcassonne",
+  "hraciOd": 2,
+  "hraciDo": 5,
+  "nejlepsi": [
+   2
+  ],
+  "casOd": 30,
+  "casDo": 45,
+  "vek": 7,
+  "narocnost": 2,
+  "hodnoceni": 8,
+  "velikost": "stredni",
+  "kategorie": [
+   "Rodinná"
+  ],
+  "autor": "Klaus-Jürgen Wrede",
+  "rok": 2000,
+  "domacnost": "Doma",
+  "popis": "Po kartičkách skládáte krajinu s městy, cestami a kláštery a obsazujete ji svými figurkami.",
+  "rozsireni": [
+   "Hostince a katedrály"
+  ],
+  "barva": 1,
+  "pridano": "2026-12-02"
+ },
+ {
+  "id": "jizdenky-prosim-evropa",
+  "nazev": "Jízdenky, prosím! Evropa",
+  "original": "Ticket to Ride: Europe",
+  "hraciOd": 2,
+  "hraciDo": 5,
+  "nejlepsi": [
+   4
+  ],
+  "casOd": 30,
+  "casDo": 60,
+  "vek": 8,
+  "narocnost": 2,
+  "hodnoceni": 8,
+  "velikost": "velka",
+  "kategorie": [
+   "Rodinná"
+  ],
+  "autor": "Alan R. Moon",
+  "rok": 2005,
+  "domacnost": "Doma",
+  "popis": "Sbíráte barevné vagónky a spojujete evropská města železnicí podle tajných jízdenek.",
+  "barva": 5,
+  "pridano": "2026-12-03"
+ },
+ {
+  "id": "kryci-jmena",
+  "nazev": "Krycí jména",
+  "original": "Codenames",
+  "hraciOd": 2,
+  "hraciDo": 8,
+  "nejlepsi": [
+   6,
+   8
+  ],
+  "casOd": 15,
+  "casDo": 15,
+  "vek": 14,
+  "narocnost": 1,
+  "hodnoceni": 9,
+  "velikost": "mala",
+  "kategorie": [
+   "Párty",
+   "Slovní"
+  ],
+  "autor": "Vlaada Chvátil",
+  "rok": 2015,
+  "domacnost": "Chalupa",
+  "popis": "Dva týmy hledají své agenty podle jednoslovných nápověd.",
+  "barva": 1,
+  "pridano": "2026-12-04"
+ },
+ {
+  "id": "pandemic",
+  "nazev": "Pandemic",
+  "original": "Pandemic",
+  "hraciOd": 2,
+  "hraciDo": 4,
+  "nejlepsi": [
+   4
+  ],
+  "casOd": 45,
+  "casDo": 45,
+  "vek": 8,
+  "narocnost": 2,
+  "hodnoceni": 8,
+  "velikost": "stredni",
+  "kategorie": [
+   "Kooperativní"
+  ],
+  "autor": "Matt Leacock",
+  "rok": 2008,
+  "domacnost": "Doma",
+  "popis": "Společně cestujete po světě a hledáte léky na čtyři nemoci dřív, než se rozšíří.",
+  "barva": 2,
+  "pujceno": true,
+  "pridano": "2026-12-05"
+ },
+ {
+  "id": "7-divu-sveta",
+  "nazev": "7 divů světa",
+  "original": "7 Wonders",
+  "hraciOd": 2,
+  "hraciDo": 7,
+  "nejlepsi": [
+   4,
+   5
+  ],
+  "casOd": 30,
+  "casDo": 30,
+  "vek": 10,
+  "narocnost": 2,
+  "hodnoceni": 8,
+  "velikost": "velka",
+  "kategorie": [
+   "Strategická",
+   "Karetní"
+  ],
+  "autor": "Antoine Bauza",
+  "rok": 2010,
+  "domacnost": "Doma",
+  "popis": "Tři věky vybíráte karty z kolujících balíčků a budujete svůj starověký div.",
+  "barva": 3,
+  "pridano": "2026-12-06"
+ },
+ {
+  "id": "azul",
+  "nazev": "Azul",
+  "original": "Azul",
+  "hraciOd": 2,
+  "hraciDo": 4,
+  "nejlepsi": [
+   2
+  ],
+  "casOd": 30,
+  "casDo": 45,
+  "vek": 8,
+  "narocnost": 2,
+  "hodnoceni": 8,
+  "velikost": "stredni",
+  "kategorie": [
+   "Rodinná",
+   "Abstraktní"
+  ],
+  "autor": "Michael Kiesling",
+  "rok": 2017,
+  "domacnost": "Doma",
+  "popis": "Obkládáte zeď paláce barevnými dlaždicemi a hlídáte, aby vám žádná nepřebyla.",
+  "barva": 7,
+  "pridano": "2026-12-07"
+ },
+ {
+  "id": "dixit",
+  "nazev": "Dixit",
+  "original": "Dixit",
+  "hraciOd": 3,
+  "hraciDo": 6,
+  "nejlepsi": [
+   5,
+   6
+  ],
+  "casOd": 30,
+  "casDo": 30,
+  "vek": 8,
+  "narocnost": 1,
+  "hodnoceni": 7,
+  "velikost": "stredni",
+  "kategorie": [
+   "Párty",
+   "Rodinná"
+  ],
+  "autor": "Jean-Louis Roubira",
+  "rok": 2008,
+  "domacnost": "Chalupa",
+  "popis": "Vypravěč popíše snovou ilustraci a ostatní hádají, která karta je jeho.",
+  "barva": 10,
+  "pridano": "2026-12-08"
+ },
+ {
+  "id": "bang",
+  "nazev": "Bang!",
+  "original": "BANG!",
+  "hraciOd": 4,
+  "hraciDo": 7,
+  "nejlepsi": [
+   7
+  ],
+  "casOd": 20,
+  "casDo": 40,
+  "vek": 10,
+  "narocnost": 2,
+  "hodnoceni": 7,
+  "velikost": "mala",
+  "kategorie": [
+   "Karetní",
+   "Párty"
+  ],
+  "autor": "Emiliano Sciarra",
+  "rok": 2002,
+  "domacnost": "Doma",
+  "popis": "Přestřelka na Divokém západě, kde kromě šerifa nikdo neví, kdo je na čí straně.",
+  "barva": 6,
+  "pridano": "2026-12-09"
+ },
+ {
+  "id": "dobble",
+  "nazev": "Dobble",
+  "original": "Spot it!",
+  "hraciOd": 2,
+  "hraciDo": 8,
+  "nejlepsi": [
+   4
+  ],
+  "casOd": 15,
+  "casDo": 15,
+  "vek": 7,
+  "narocnost": 1,
+  "hodnoceni": 6,
+  "velikost": "mala",
+  "kategorie": [
+   "Postřehová",
+   "Dětská"
+  ],
+  "autor": "Denis Blanchot",
+  "rok": 2009,
+  "domacnost": "Doma",
+  "popis": "Každé dvě karty mají společný právě jeden obrázek. Kdo ho najde první, bere.",
+  "barva": 3,
+  "pridano": "2026-12-10"
+ },
+ {
+  "id": "na-kridlech",
+  "nazev": "Na křídlech",
+  "original": "Wingspan",
+  "hraciOd": 1,
+  "hraciDo": 5,
+  "nejlepsi": [
+   3
+  ],
+  "casOd": 40,
+  "casDo": 70,
+  "vek": 10,
+  "narocnost": 3,
+  "hodnoceni": 9,
+  "velikost": "velka",
+  "kategorie": [
+   "Strategická",
+   "Karetní"
+  ],
+  "autor": "Elizabeth Hargrave",
+  "rok": 2019,
+  "domacnost": "Doma",
+  "popis": "Lákáte ptáky do svých biotopů a skládáte z jejich schopností co nejlepší kombinace.",
+  "barva": 7,
+  "pridano": "2026-12-11"
+ },
+ {
+  "id": "mars-teraformace",
+  "nazev": "Mars: Teraformace",
+  "original": "Terraforming Mars",
+  "hraciOd": 1,
+  "hraciDo": 5,
+  "nejlepsi": [
+   3
+  ],
+  "casOd": 120,
+  "casDo": 120,
+  "vek": 12,
+  "narocnost": 4,
+  "hodnoceni": 9,
+  "velikost": "velka",
+  "kategorie": [
+   "Strategická"
+  ],
+  "autor": "Jacob Fryxelius",
+  "rok": 2016,
+  "domacnost": "Chalupa",
+  "popis": "Korporace soutěží, kdo nejvíc přispěje k tomu, aby se na Marsu dalo žít.",
+  "rozsireni": [
+   "Předehra"
+  ],
+  "barva": 1,
+  "pridano": "2026-12-12"
+ },
+ {
+  "id": "sachy",
+  "nazev": "Šachy",
+  "hraciOd": 2,
+  "hraciDo": 2,
+  "nejlepsi": [
+   2
+  ],
+  "casOd": 30,
+  "casDo": 90,
+  "vek": 6,
+  "narocnost": 4,
+  "hodnoceni": 7,
+  "velikost": "stredni",
+  "kategorie": [
+   "Abstraktní"
+  ],
+  "domacnost": "Doma",
+  "popis": "Klasika pro dva, která se neomrzí.",
+  "barva": 8,
+  "pridano": "2026-12-13"
+ },
+ {
+  "id": "everdell",
+  "nazev": "Everdell",
+  "hraciOd": 1,
+  "hraciDo": 4,
+  "casOd": 40,
+  "casDo": 80,
+  "vek": 13,
+  "narocnost": 3,
+  "velikost": "velka",
+  "kategorie": [
+   "Strategická",
+   "Karetní"
+  ],
+  "autor": "James A. Wilson",
+  "rok": 2018,
+  "popis": "Lesní zvířátka staví město pod velkým stromem a shánějí na něj suroviny během čtyř ročních období.",
+  "poznamka": "Hráli jsme u kamarádů a moc se nám líbila.",
+  "barva": 4,
+  "prani": true,
+  "pridano": "2026-12-10"
+ }
+]

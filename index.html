@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="cs" data-typ="knihy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Knihovna</title>
+<meta name="description" content="Domácí knihovna: katalog knížek a deskových her, seznam přání a podrobnosti ke každé knížce i hře.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2312303f'/%3E%3Cpath fill='%23ffc533' d='M5 8h5v17H5z'/%3E%3Cpath fill='%23fff' d='M11 6h4v19h-4z'/%3E%3Crect x='17' y='15' width='10' height='10' rx='2' fill='%23d8322a'/%3E%3Cg fill='%23fff'%3E%3Ccircle cx='20' cy='18' r='1.300'/%3E%3Ccircle cx='24' cy='22' r='1.300'/%3E%3C/g%3E%3C/svg%3E">
+<!-- Barvy podle posledního výběru se nastaví hned, ať stránka při načítání neproblikne. -->
+<script>{let t=location.hash.slice(1).split('/')[0];try{if(!/^(knihy|hry)$/.test(t))t=localStorage.getItem('knihovna.typ')}catch{}if(t==='hry')document.documentElement.dataset.typ=t}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Nunito:wght@900&family=Rubik:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<nav class="mista"><div class="wrap">
+  <div id="domacnosti" role="group" aria-label="Domácnost"></div>
+  <div id="typy" role="group" aria-label="Knížky nebo hry"></div>
+</div></nav>
+<header class="wrap top">
+  <h1>Knihovna</h1>
+  <p id="pocet" aria-live="polite">Načítám…</p>
+  <div class="views" id="views" role="group" aria-label="Způsob zobrazení"></div>
+</header>
+<div class="wrap knihovny" id="knihovny" role="group" aria-label="Knihovna" hidden></div>
+
+<form class="wrap filters" id="f-knihy" autocomplete="off" hidden>
+  <label class="wide">Hledat<input name="text" type="search" placeholder="Název, autor, série, ISBN"></label>
+  <label>Žánr<select name="zanr"><option value="">Všechny</option></select></label>
+  <label>Věk čtenáře<select name="vek"><option value="">Nezáleží</option><option value="3">3 roky</option><option value="6">6 let</option><option value="8">8 let</option><option value="10">10 let</option><option value="12">12 let</option><option value="15">15 let</option></select></label>
+  <label data-ne-prani>Čtení<select name="stav"><option value="">Všechny</option><option value="ne">Ještě nepřečtené</option><option value="chci">Chceme přečíst</option><option value="rozectena">Rozečtené</option><option value="prectena">Přečtené</option></select></label>
+  <label hidden>Police<select name="police"><option value="">Všechny</option></select></label>
+  <label>Řadit podle<select name="razeni"><option value="autor">Autora</option><option value="nazev">Názvu</option><option value="misto">Místa v knihovně</option><option value="hodnoceni">Hodnocení</option><option value="stran">Počtu stran</option><option value="rok">Roku vydání</option><option value="pridano">Naposledy přidané</option></select></label>
+  <div class="acts">
+    <button type="button" class="losuj main">Vyber knížku</button>
+    <button type="reset" hidden>Zrušit filtry</button>
+  </div>
+</form>
+
+<form class="wrap filters" id="f-hry" autocomplete="off" hidden>
+  <label class="wide">Hledat<input name="text" type="search" placeholder="Název, autor, kategorie"></label>
+  <label>Kolik vás bude<select name="hraci"><option value="">Nezáleží</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option value="8">8 a víc</option></select></label>
+  <label>Kolik máte času<select name="cas"><option value="">Nezáleží</option><option value="30">Do 30 min</option><option value="60">Do hodiny</option><option value="120">Do 2 hodin</option></select></label>
+  <label>Nejmladší hráč<select name="vek"><option value="">Nezáleží</option><option value="4">4 roky</option><option value="6">6 let</option><option value="8">8 let</option><option value="10">10 let</option><option value="12">12 let</option><option value="14">14 let</option></select></label>
+  <label>Kategorie<select name="kategorie"><option value="">Všechny</option></select></label>
+  <label>Řadit podle<select name="razeni"><option value="nazev">Názvu</option><option value="hodnoceni">Hodnocení</option><option value="cas">Délky hry</option><option value="narocnost">Náročnosti</option><option value="hraci">Počtu hráčů</option><option value="pridano">Naposledy přidané</option></select></label>
+  <div class="acts">
+    <button type="button" class="losuj main">Vylosuj hru</button>
+    <button type="reset" hidden>Zrušit filtry</button>
+  </div>
+</form>
+
+<p class="wrap note" id="ukazka" hidden>Tohle jsou ukázková data, ne skutečná knihovna. <a href="./">Zpět na katalog</a></p>
+<main id="obsah" class="wrap"></main>
+
+<footer class="wrap">
+  <button id="kopie">Kopírovat seznam jako text</button>
+  <button id="sprava">Správa katalogu</button>
+  <button id="nova" class="main" hidden>Přidat</button>
+  <span id="stav" role="status"></span>
+</footer>
+
+<dialog id="detail" aria-labelledby="d-nazev"></dialog>
+<dialog id="uprava" aria-labelledby="u-nadpis"></dialog>
+<script src="app.js?v=1"></script>
+<script src="knihy.js?v=1"></script>
+<script src="hry.js?v=1"></script>
+<script src="sprava.js?v=1"></script>
+</body>
+</html>
